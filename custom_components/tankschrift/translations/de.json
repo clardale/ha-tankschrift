@@ -1,0 +1,123 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tankschrift",
+        "description": "Was möchtest du verfolgen?",
+        "menu_options": {
+          "plek": "Tankstellen rund um einen festen Ort",
+          "volg": "Tankstellen rund um Wohnmobil, Auto oder Handy",
+          "land": "Der Kraftstoffpreis eines Landes"
+        }
+      },
+      "plek": {
+        "title": "Tankstellen rund um einen festen Ort",
+        "description": "Setze die Nadel auf deine Urlaubsadresse und passe den Kreis an (1 bis 25 km). Einzelne Tankstellen haben wir in Frankreich, Spanien, Portugal, Österreich und Italien. Für andere EU-Länder wählst du den Landespreis.",
+        "data": {
+          "name": "Name",
+          "location": "Ort und Umkreis"
+        },
+        "data_description": {
+          "name": "Zum Beispiel der Campingplatz oder die Stadt."
+        }
+      },
+      "volg": {
+        "title": "Tankstellen rund um Wohnmobil, Auto oder Handy",
+        "description": "Die Sensoren wandern mit, sobald das Gerät mehr als einen Kilometer entfernt ist. Außerhalb von Frankreich, Spanien, Portugal, Österreich und Italien sind sie unbekannt.",
+        "data": {
+          "volg": "Gerät oder Person",
+          "straal": "Umkreis"
+        }
+      },
+      "land": {
+        "title": "Der Kraftstoffpreis eines Landes",
+        "description": "Niederlande: Tagesdurchschnitt des CBS. Belgien: der amtliche Höchstpreis. Andere EU-Länder: der Wochendurchschnitt.",
+        "data": {
+          "land": "Land"
+        }
+      }
+    },
+    "error": {
+      "straal": "Wähle einen Umkreis von 1 bis 25 Kilometern.",
+      "geen_pompen": "Keine Tankstellen in diesem Kreis. Einzelne Tankstellen haben wir nur in Frankreich, Spanien, Portugal, Österreich und Italien. Wähle einen größeren Kreis oder gehe zurück und wähle einen Landespreis.",
+      "geen_verbinding": "Tankschrift.nl ist nicht erreichbar. Bitte versuche es gleich noch einmal."
+    },
+    "abort": {
+      "already_configured": "Das hast du schon eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Umkreis",
+        "data": {
+          "straal": "Umkreis"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "goedkoopste_diesel": {
+        "name": "Günstigster Preis Diesel"
+      },
+      "goedkoopste_benzine": {
+        "name": "Günstigster Preis Super 95"
+      },
+      "goedkoopste_lpg": {
+        "name": "Günstigster Preis Autogas"
+      },
+      "gewoon_diesel": {
+        "name": "Üblicher Preis Diesel"
+      },
+      "gewoon_benzine": {
+        "name": "Üblicher Preis Super 95"
+      },
+      "gewoon_lpg": {
+        "name": "Üblicher Preis Autogas"
+      },
+      "land_diesel": {
+        "name": "Preis Diesel"
+      },
+      "land_benzine": {
+        "name": "Preis Super 95"
+      },
+      "land_lpg": {
+        "name": "Preis Autogas"
+      }
+    }
+  },
+  "selector": {
+    "land": {
+      "options": {
+        "at": "Österreich",
+        "be": "Belgien",
+        "bg": "Bulgarien",
+        "cy": "Zypern",
+        "cz": "Tschechien",
+        "de": "Deutschland",
+        "dk": "Dänemark",
+        "ee": "Estland",
+        "es": "Spanien",
+        "fi": "Finnland",
+        "fr": "Frankreich",
+        "gr": "Griechenland",
+        "hr": "Kroatien",
+        "hu": "Ungarn",
+        "ie": "Irland",
+        "it": "Italien",
+        "lt": "Litauen",
+        "lu": "Luxemburg",
+        "lv": "Lettland",
+        "mt": "Malta",
+        "nl": "Niederlande",
+        "pl": "Polen",
+        "pt": "Portugal",
+        "ro": "Rumänien",
+        "se": "Schweden",
+        "si": "Slowenien",
+        "sk": "Slowakei"
+      }
+    }
+  }
+}

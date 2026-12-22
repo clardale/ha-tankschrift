@@ -1,0 +1,123 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tankschrift",
+        "description": "What do you want to follow?",
+        "menu_options": {
+          "plek": "Stations around a fixed place",
+          "volg": "Stations around your camper, car or phone",
+          "land": "The fuel price of a country"
+        }
+      },
+      "plek": {
+        "title": "Stations around a fixed place",
+        "description": "Put the pin on your holiday address and size the circle (1 to 25 km). We have individual stations in France, Spain, Portugal, Austria and Italy. For other EU countries, choose the country price.",
+        "data": {
+          "name": "Name",
+          "location": "Place and radius"
+        },
+        "data_description": {
+          "name": "For example the campsite or the town."
+        }
+      },
+      "volg": {
+        "title": "Stations around your camper, car or phone",
+        "description": "The sensors move along once the device is more than a kilometre away. Outside France, Spain, Portugal, Austria and Italy they are unknown.",
+        "data": {
+          "volg": "Device or person",
+          "straal": "Radius"
+        }
+      },
+      "land": {
+        "title": "The fuel price of a country",
+        "description": "Netherlands: daily average from Statistics Netherlands. Belgium: the official maximum price. Other EU countries: the weekly average.",
+        "data": {
+          "land": "Country"
+        }
+      }
+    },
+    "error": {
+      "straal": "Choose a radius from 1 to 25 kilometres.",
+      "geen_pompen": "No stations in this circle. We only have individual stations in France, Spain, Portugal, Austria and Italy. Choose a larger circle, or go back and choose a country price.",
+      "geen_verbinding": "Tankschrift.nl cannot be reached. Please try again in a moment."
+    },
+    "abort": {
+      "already_configured": "You have already set this up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Radius",
+        "data": {
+          "straal": "Radius"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "goedkoopste_diesel": {
+        "name": "Cheapest diesel"
+      },
+      "goedkoopste_benzine": {
+        "name": "Cheapest petrol 95"
+      },
+      "goedkoopste_lpg": {
+        "name": "Cheapest LPG"
+      },
+      "gewoon_diesel": {
+        "name": "Typical price diesel"
+      },
+      "gewoon_benzine": {
+        "name": "Typical price petrol 95"
+      },
+      "gewoon_lpg": {
+        "name": "Typical price LPG"
+      },
+      "land_diesel": {
+        "name": "Price diesel"
+      },
+      "land_benzine": {
+        "name": "Price petrol 95"
+      },
+      "land_lpg": {
+        "name": "Price LPG"
+      }
+    }
+  },
+  "selector": {
+    "land": {
+      "options": {
+        "at": "Austria",
+        "be": "Belgium",
+        "bg": "Bulgaria",
+        "cy": "Cyprus",
+        "cz": "Czechia",
+        "de": "Germany",
+        "dk": "Denmark",
+        "ee": "Estonia",
+        "es": "Spain",
+        "fi": "Finland",
+        "fr": "France",
+        "gr": "Greece",
+        "hr": "Croatia",
+        "hu": "Hungary",
+        "ie": "Ireland",
+        "it": "Italy",
+        "lt": "Lithuania",
+        "lu": "Luxembourg",
+        "lv": "Latvia",
+        "mt": "Malta",
+        "nl": "Netherlands",
+        "pl": "Poland",
+        "pt": "Portugal",
+        "ro": "Romania",
+        "se": "Sweden",
+        "si": "Slovenia",
+        "sk": "Slovakia"
+      }
+    }
+  }
+}

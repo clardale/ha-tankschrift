@@ -1,0 +1,123 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tankschrift",
+        "description": "Wat wil je volgen?",
+        "menu_options": {
+          "plek": "Pompen rond een vaste plek",
+          "volg": "Pompen rond je camper, auto of telefoon",
+          "land": "De brandstofprijs van een land"
+        }
+      },
+      "plek": {
+        "title": "Pompen rond een vaste plek",
+        "description": "Zet de speld op je vakantieadres en trek de cirkel op maat (1 tot 25 km). Losse pompen hebben we in Frankrijk, Spanje, Portugal, Oostenrijk en Italië. Voor Nederland en België kies je de landprijs.",
+        "data": {
+          "name": "Naam",
+          "location": "Plek en straal"
+        },
+        "data_description": {
+          "name": "Bijvoorbeeld de camping of de stad."
+        }
+      },
+      "volg": {
+        "title": "Pompen rond je camper, auto of telefoon",
+        "description": "De sensoren schuiven mee zodra het apparaat meer dan een kilometer verderop is. Buiten Frankrijk, Spanje, Portugal, Oostenrijk en Italië zijn ze onbekend.",
+        "data": {
+          "volg": "Apparaat of persoon",
+          "straal": "Straal"
+        }
+      },
+      "land": {
+        "title": "De brandstofprijs van een land",
+        "description": "Nederland: het gemiddelde per dag van het CBS. België: de officiële maximumprijs. De andere EU-landen: het gemiddelde per week.",
+        "data": {
+          "land": "Land"
+        }
+      }
+    },
+    "error": {
+      "straal": "Kies een straal van 1 tot 25 kilometer.",
+      "geen_pompen": "Geen pompen in deze cirkel. Losse pompen hebben we alleen in Frankrijk, Spanje, Portugal, Oostenrijk en Italië. Kies een grotere cirkel, of ga terug en kies de prijs van een land.",
+      "geen_verbinding": "Tankschrift.nl is niet bereikbaar. Probeer het zo nog eens."
+    },
+    "abort": {
+      "already_configured": "Deze heb je al ingesteld."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Straal",
+        "data": {
+          "straal": "Straal"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "goedkoopste_diesel": {
+        "name": "Goedkoopste diesel"
+      },
+      "goedkoopste_benzine": {
+        "name": "Goedkoopste benzine 95"
+      },
+      "goedkoopste_lpg": {
+        "name": "Goedkoopste lpg"
+      },
+      "gewoon_diesel": {
+        "name": "Gewone prijs diesel"
+      },
+      "gewoon_benzine": {
+        "name": "Gewone prijs benzine 95"
+      },
+      "gewoon_lpg": {
+        "name": "Gewone prijs lpg"
+      },
+      "land_diesel": {
+        "name": "Prijs diesel"
+      },
+      "land_benzine": {
+        "name": "Prijs benzine 95"
+      },
+      "land_lpg": {
+        "name": "Prijs lpg"
+      }
+    }
+  },
+  "selector": {
+    "land": {
+      "options": {
+        "at": "Oostenrijk",
+        "be": "België",
+        "bg": "Bulgarije",
+        "cy": "Cyprus",
+        "cz": "Tsjechië",
+        "de": "Duitsland",
+        "dk": "Denemarken",
+        "ee": "Estland",
+        "es": "Spanje",
+        "fi": "Finland",
+        "fr": "Frankrijk",
+        "gr": "Griekenland",
+        "hr": "Kroatië",
+        "hu": "Hongarije",
+        "ie": "Ierland",
+        "it": "Italië",
+        "lt": "Litouwen",
+        "lu": "Luxemburg",
+        "lv": "Letland",
+        "mt": "Malta",
+        "nl": "Nederland",
+        "pl": "Polen",
+        "pt": "Portugal",
+        "ro": "Roemenië",
+        "se": "Zweden",
+        "si": "Slovenië",
+        "sk": "Slowakije"
+      }
+    }
+  }
+}
