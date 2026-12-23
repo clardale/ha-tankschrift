@@ -22,8 +22,8 @@ maximumprijs per dag, voor de andere landen het weekgemiddelde van de Europese C
 [![Open je Home Assistant en voeg deze repository toe aan de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=ha-tankschrift&category=integration)
 
 1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
-   `https://github.com/clardale/ha-tankschrift`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
-   gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
+   `https://github.com/clardale/ha-tankschrift`. Druk op *Toevoegen*. De eerste keer vraagt Home
+   Assistant je akkoord op de risico's, en om GitHub te koppelen; daar heb je een gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
 2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. *Instellingen*, *Apparaten en diensten*, *Integratie toevoegen*, *Tankschrift*.
 
