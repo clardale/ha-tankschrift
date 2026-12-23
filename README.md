@@ -23,7 +23,7 @@ maximumprijs per dag, voor de andere landen het weekgemiddelde van de Europese C
 
 1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
    `https://github.com/clardale/ha-tankschrift`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
-   gratis GitHub-account voor nodig.
+   gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
 2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. *Instellingen*, *Apparaten en diensten*, *Integratie toevoegen*, *Tankschrift*.
 
