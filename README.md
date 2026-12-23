@@ -1,6 +1,6 @@
 # Tankschrift voor Home Assistant
 
-Brandstofprijzen in Home Assistant, gratis, **zonder account en zonder sleutel**. De gegevens komen van
+Brandstofprijzen in Home Assistant, gratis, **zonder account bij ons en zonder sleutel**. De gegevens komen van
 [tankschrift.nl](https://tankschrift.nl/home-assistant.html). *([English below](#english))*
 
 ![Een dashboard met de goedkoopste diesel en benzine rond Nice en de Nederlandse dieselprijs](docs/dashboard.png)
@@ -19,14 +19,17 @@ maximumprijs per dag, voor de andere landen het weekgemiddelde van de Europese C
 
 ## Installeren
 
-[![Open je Home Assistant en voeg deze repository toe aan HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=ha-tankschrift&category=integration)
+[![Open je Home Assistant en voeg deze repository toe aan de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=ha-tankschrift&category=integration)
 
-1. Druk op de knop hierboven, of voeg in HACS bij *Aangepaste repositories*
-   `https://github.com/clardale/ha-tankschrift` toe als type *Integratie*.
-2. Download *Tankschrift* en start Home Assistant opnieuw.
+1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
+   `https://github.com/clardale/ha-tankschrift`. De eerste keer vraagt Home Assistant je om GitHub te koppelen; daar heb je een
+   gratis GitHub-account voor nodig.
+2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
 3. *Instellingen*, *Apparaten en diensten*, *Integratie toevoegen*, *Tankschrift*.
 
-Zonder HACS: kopieer `custom_components/tankschrift` naar je eigen `custom_components`.
+De Marketplace zit in Home Assistant sinds versie 2026.11. Op een oudere versie gaat het via [HACS](https://hacs.xyz), met
+dezelfde knop. Met de hand kan ook: kopieer `custom_components/tankschrift` naar de map `custom_components` in je
+configuratiemap en start Home Assistant opnieuw.
 
 ## Sensoren
 
@@ -81,7 +84,7 @@ tot de pompen rekent hij zelf uit. Je precieze plek verlaat je huis niet.
 
 ## English
 
-Fuel prices in Home Assistant, free, no account or API key. Follow the cheapest station around a **fixed place** or
+Fuel prices in Home Assistant, free, no account with us and no API key. Follow the cheapest station around a **fixed place** or
 around **your camper, car or phone** (France, Spain, Portugal, Austria, Italy), or the **price of a country** (all 27
 EU countries, with the change since last week). Individual stations in the Netherlands and Belgium are not available:
 those countries publish no open list of prices per station. There are no prices for the United Kingdom, and no individual
@@ -96,8 +99,8 @@ type: custom:tankschrift-card
 entity: sensor.tankschrift_nice_cheapest_diesel
 ```
 
-Install through HACS as a custom repository (type
-*Integration*), restart, then add *Tankschrift* under *Devices & services*. The interface is available in English,
+Use the button above, or go to *Settings*, *Marketplace*, *Add from link* and paste the address of this repository (Home
+Assistant 2026.11 or newer asks you to connect GitHub first; older versions use HACS). Then add *Tankschrift* under *Devices & services*. The interface is available in English,
 German and Dutch. Attribute names are in Dutch: `pomp` is the station, `adres` the address, `dag` the day the price
 was reported.
 
