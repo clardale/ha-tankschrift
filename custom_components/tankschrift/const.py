@@ -8,6 +8,7 @@ SITE: Final = "https://tankschrift.nl"
 TEGEL_URL: Final = SITE + "/pompen/{tegel}.json"
 DAGEN_URL: Final = SITE + "/data/pompdagen.json"
 LANDEN_URL: Final = SITE + "/data/landprijzen.json"
+KAART_URL: Final = "/tankschrift/tankschrift-card.js"  # op je eigen Home Assistant
 
 CONF_SOORT: Final = "soort"
 CONF_STRAAL: Final = "straal"  # kilometer

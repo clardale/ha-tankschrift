@@ -33,7 +33,7 @@ Zonder HACS: kopieer `custom_components/tankschrift` naar je eigen `custom_compo
 Bij een plek of apparaat, voor diesel, benzine 95 en lpg:
 
 - **Goedkoopste**: de laagste prijs in de straal. Attributen: `pomp`, `adres`, `plaats`, `afstand_km`, `dag` (wanneer
-  de pomp de prijs meldde), `route` (link naar Google Maps), `goedkoopste_vijf`, en `latitude` en `longitude`, zodat
+  de pomp de prijs meldde), `route` (link naar Google Maps), `gewone_prijs`, `goedkoopste_vijf`, en `latitude` en `longitude`, zodat
   de pomp op een kaart kan.
 - **Gewone prijs**: de middelste prijs van alle pompen in de straal, met `pompen` (het aantal).
 
@@ -41,6 +41,20 @@ Bij een land: de prijs, met `dag`, `week_eerder`, `verschil_week` en `soort_prij
 
 De site ververst de prijzen twee keer per dag; de integratie kijkt elke drie uur. Een prijs van meer dan een week oud
 tonen we niet: de sensor is dan *onbekend*. De prijs aan de pomp geldt altijd.
+
+## Het kaartje
+
+Sinds 0.2.0 zit er een kaartje bij: de vijf goedkoopste pompen met prijs, adres, afstand en de dag van de prijs. Tik op
+een pomp voor de route. Voeg op je dashboard een kaart toe en zoek op *Tankschrift*, of in yaml:
+
+```yaml
+type: custom:tankschrift-card
+entity: sensor.tankschrift_nice_goedkoopste_diesel
+title: Diesel rond Nice # mag weg
+rows: 5 # 1 tot en met 5, mag weg
+```
+
+Het kaartje laadt vanzelf mee; je hoeft geen bron toe te voegen. Zie je het na een update niet, ververs dan je browser.
 
 ## Een bericht als de diesel zakt
 
@@ -70,7 +84,19 @@ tot de pompen rekent hij zelf uit. Je precieze plek verlaat je huis niet.
 Fuel prices in Home Assistant, free, no account or API key. Follow the cheapest station around a **fixed place** or
 around **your camper, car or phone** (France, Spain, Portugal, Austria, Italy), or the **price of a country** (all 27
 EU countries, with the change since last week). Individual stations in the Netherlands and Belgium are not available:
-those countries publish no open list of prices per station. Install through HACS as a custom repository (type
+those countries publish no open list of prices per station. There are no prices for the United Kingdom, and no individual
+stations in Germany. More: [fuel prices in Home Assistant](https://tankschrift.nl/en/fuel-prices-home-assistant.html).
+
+![A dashboard with the five cheapest stations around Nice and prices for Ireland, France and Luxembourg](docs/dashboard-en.png)
+
+Since 0.2.0 there is a dashboard card with the five cheapest stations. Add a card and search for *Tankschrift*, or:
+
+```yaml
+type: custom:tankschrift-card
+entity: sensor.tankschrift_nice_cheapest_diesel
+```
+
+Install through HACS as a custom repository (type
 *Integration*), restart, then add *Tankschrift* under *Devices & services*. The interface is available in English,
 German and Dutch. Attribute names are in Dutch: `pomp` is the station, `adres` the address, `dag` the day the price
 was reported.

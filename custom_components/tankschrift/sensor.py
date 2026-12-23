@@ -67,6 +67,8 @@ def _regel(p: Prijs) -> dict[str, Any]:
         "plaats": p.plaats,
         "afstand_km": p.afstand_km,
         "dag": p.dag.isoformat() if p.dag else None,
+        ATTR_LATITUDE: p.breedte,
+        ATTR_LONGITUDE: p.lengte,
     }
 
 
@@ -95,9 +97,8 @@ class Goedkoopste(_InDeBuurt):
         bron = BRONNEN.get(p.land or "")
         return {
             **{k: v for k, v in _regel(p).items() if k != "prijs"},
-            ATTR_LATITUDE: p.breedte,
-            ATTR_LONGITUDE: p.lengte,
             "route": f"https://www.google.com/maps/dir/?api=1&destination={p.breedte},{p.lengte}",
+            "gewone_prijs": gewone_prijs(self.prijzen),
             "goedkoopste_vijf": [_regel(x) for x in self.prijzen[:IN_LIJST]],
             "attribution": f"Tankschrift.nl; bron: {bron}" if bron else "Tankschrift.nl",
         }

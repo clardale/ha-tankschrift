@@ -2,6 +2,7 @@ from datetime import timedelta
 import json
 from pathlib import Path
 
+from homeassistant.components.frontend import DATA_EXTRA_MODULE_URL
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.util import dt as dt_util
@@ -13,6 +14,7 @@ from custom_components.tankschrift.pompen import tegels_rond
 
 NICE = (43.70, 7.26)
 MADRID = (40.42, -3.70)
+pytestmark = pytest.mark.usefixtures("zonder_webserver")
 PLEK = {"soort": "plek", "latitude": NICE[0], "longitude": NICE[1], "straal": 5}
 LANDPRIJZEN = {
     "landen": {
@@ -73,12 +75,24 @@ async def test_plek_geeft_goedkoopste_en_gewone_prijs(hass, site):
     assert diesel.attributes["latitude"] == 43.69
     assert diesel.attributes["unit_of_measurement"] == "€/L"
     assert [x["prijs"] for x in diesel.attributes["goedkoopste_vijf"]] == [1.55, 1.65, 1.75]
+    assert diesel.attributes["gewone_prijs"] == 1.65
+    assert diesel.attributes["goedkoopste_vijf"][1]["latitude"] == 43.71
     assert "data.gouv.fr" in diesel.attributes["attribution"]
     gewoon = hass.states.get("sensor.tankschrift_nice_typical_price_diesel")
     assert gewoon.state == "1.65" and gewoon.attributes["pompen"] == 3
     assert hass.states.get("sensor.tankschrift_nice_cheapest_lpg").state == "unknown"
     assert await hass.config_entries.async_unload(entry.entry_id)
     assert entry.state is ConfigEntryState.NOT_LOADED
+
+
+async def test_kaartje_wordt_een_keer_aangemeld(hass, site):
+    await start(hass, PLEK)
+    await start(hass, {"soort": "land", "land": "nl"}, "Nederland")
+    hass.http.async_register_static_paths.assert_awaited_once()
+    (pad,) = hass.http.async_register_static_paths.await_args.args[0]
+    assert Path(pad.path).is_file()
+    versie = json.loads((Path(pad.path).parents[1] / "manifest.json").read_text())["version"]
+    assert hass.data[DATA_EXTRA_MODULE_URL] == {f"{pad.url_path}?v={versie}"}
 
 
 async def test_site_weg_geeft_nieuwe_poging(hass, aioclient_mock):
