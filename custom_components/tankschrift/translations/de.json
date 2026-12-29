@@ -12,7 +12,7 @@
       },
       "plek": {
         "title": "Tankstellen rund um einen festen Ort",
-        "description": "Setze die Nadel auf deine Urlaubsadresse und passe den Kreis an (1 bis 25 km). Einzelne Tankstellen haben wir in Frankreich, Spanien, Portugal, Österreich und Italien. Für andere EU-Länder wählst du den Landespreis.",
+        "description": "Setze die Nadel auf deine Urlaubsadresse und passe den Kreis an (1 bis 25 km). Einzelne Tankstellen haben wir in Frankreich, Spanien, Portugal und Italien. Für andere EU-Länder wählst du den Landespreis.",
         "data": {
           "name": "Name",
           "location": "Ort und Umkreis"
@@ -23,7 +23,7 @@
       },
       "volg": {
         "title": "Tankstellen rund um Wohnmobil, Auto oder Handy",
-        "description": "Die Sensoren wandern mit, sobald das Gerät mehr als einen Kilometer entfernt ist. Außerhalb von Frankreich, Spanien, Portugal, Österreich und Italien sind sie unbekannt.",
+        "description": "Die Sensoren wandern mit, sobald das Gerät mehr als einen Kilometer entfernt ist. Außerhalb von Frankreich, Spanien, Portugal und Italien sind sie unbekannt.",
         "data": {
           "volg": "Gerät oder Person",
           "straal": "Umkreis"
@@ -39,7 +39,7 @@
     },
     "error": {
       "straal": "Wähle einen Umkreis von 1 bis 25 Kilometern.",
-      "geen_pompen": "Keine Tankstellen in diesem Kreis. Einzelne Tankstellen haben wir nur in Frankreich, Spanien, Portugal, Österreich und Italien. Wähle einen größeren Kreis oder gehe zurück und wähle einen Landespreis.",
+      "geen_pompen": "Keine Tankstellen in diesem Kreis. Einzelne Tankstellen haben wir nur in Frankreich, Spanien, Portugal und Italien. Wähle einen größeren Kreis oder gehe zurück und wähle einen Landespreis.",
       "geen_verbinding": "Tankschrift.nl ist nicht erreichbar. Bitte versuche es gleich noch einmal."
     },
     "abort": {
