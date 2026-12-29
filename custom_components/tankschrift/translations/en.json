@@ -12,7 +12,7 @@
       },
       "plek": {
         "title": "Stations around a fixed place",
-        "description": "Put the pin on your holiday address and size the circle (1 to 25 km). We have individual stations in France, Spain, Portugal, Austria and Italy. For other EU countries, choose the country price.",
+        "description": "Put the pin on your holiday address and size the circle (1 to 25 km). We have individual stations in France, Spain, Portugal and Italy. For other EU countries, choose the country price.",
         "data": {
           "name": "Name",
           "location": "Place and radius"
@@ -23,7 +23,7 @@
       },
       "volg": {
         "title": "Stations around your camper, car or phone",
-        "description": "The sensors move along once the device is more than a kilometre away. Outside France, Spain, Portugal, Austria and Italy they are unknown.",
+        "description": "The sensors move along once the device is more than a kilometre away. Outside France, Spain, Portugal and Italy they are unknown.",
         "data": {
           "volg": "Device or person",
           "straal": "Radius"
@@ -39,7 +39,7 @@
     },
     "error": {
       "straal": "Choose a radius from 1 to 25 kilometres.",
-      "geen_pompen": "No stations in this circle. We only have individual stations in France, Spain, Portugal, Austria and Italy. Choose a larger circle, or go back and choose a country price.",
+      "geen_pompen": "No stations in this circle. We only have individual stations in France, Spain, Portugal and Italy. Choose a larger circle, or go back and choose a country price.",
       "geen_verbinding": "Tankschrift.nl cannot be reached. Please try again in a moment."
     },
     "abort": {

@@ -9,7 +9,7 @@ Je kiest wat je wilt volgen:
 
 | Keuze | Wat je krijgt | Waar |
 |---|---|---|
-| **Een vaste plek** | de goedkoopste pomp en de gewone prijs binnen 1 tot 25 km | Frankrijk, Spanje, Portugal, Oostenrijk, Italië |
+| **Een vaste plek** | de goedkoopste pomp en de gewone prijs binnen 1 tot 25 km | Frankrijk, Spanje, Portugal, Italië |
 | **Je camper, auto of telefoon** | hetzelfde, maar het schuift mee als het apparaat beweegt | idem |
 | **Een land** | de landprijs en het verschil met een week eerder | alle 27 EU-landen, ook Nederland en België |
 
@@ -85,7 +85,7 @@ tot de pompen rekent hij zelf uit. Je precieze plek verlaat je huis niet.
 ## English
 
 Fuel prices in Home Assistant, free, no account with us and no API key. Follow the cheapest station around a **fixed place** or
-around **your camper, car or phone** (France, Spain, Portugal, Austria, Italy), or the **price of a country** (all 27
+around **your camper, car or phone** (France, Spain, Portugal, Italy), or the **price of a country** (all 27
 EU countries, with the change since last week). Individual stations in the Netherlands and Belgium are not available:
 those countries publish no open list of prices per station. There are no prices for the United Kingdom, and no individual
 stations in Germany. More: [fuel prices in Home Assistant](https://tankschrift.nl/en/fuel-prices-home-assistant.html).
@@ -107,7 +107,7 @@ was reported.
 ## Bronnen
 
 Frankrijk: Prix des carburants, Ministère de l'Économie (data.gouv.fr), Licence Ouverte 2.0. Spanje: Geoportal de
-Gasolineras, MITECO. Portugal: DGEG. Oostenrijk: E-Control. Italië: Osservaprezzi carburanti, MIMIT, IODL 2.0.
+Gasolineras, MITECO. Portugal: DGEG. Italië: Osservaprezzi carburanti, MIMIT, IODL 2.0.
 Nederland: CBS StatLine 80416ned. België: Statbel. Overige landen: Weekly Oil Bulletin, Europese Commissie. Geen van
 deze instanties heeft deze integratie goedgekeurd of aanbevolen.
 

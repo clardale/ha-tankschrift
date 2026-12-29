@@ -39,6 +39,5 @@ BRONNEN: Final = {
     "fr": "Prix des carburants, Ministère de l'Économie (data.gouv.fr), Licence Ouverte 2.0",
     "es": "Geoportal de Gasolineras, MITECO",
     "pt": "DGEG, precoscombustiveis.dgeg.gov.pt",
-    "at": "E-Control, Spritpreisrechner",
     "it": "Osservaprezzi carburanti, MIMIT, IODL 2.0",
 }

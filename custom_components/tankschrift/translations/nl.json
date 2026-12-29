@@ -12,7 +12,7 @@
       },
       "plek": {
         "title": "Pompen rond een vaste plek",
-        "description": "Zet de speld op je vakantieadres en trek de cirkel op maat (1 tot 25 km). Losse pompen hebben we in Frankrijk, Spanje, Portugal, Oostenrijk en Italië. Voor Nederland en België kies je de landprijs.",
+        "description": "Zet de speld op je vakantieadres en trek de cirkel op maat (1 tot 25 km). Losse pompen hebben we in Frankrijk, Spanje, Portugal en Italië. Voor Nederland en België kies je de landprijs.",
         "data": {
           "name": "Naam",
           "location": "Plek en straal"
@@ -23,7 +23,7 @@
       },
       "volg": {
         "title": "Pompen rond je camper, auto of telefoon",
-        "description": "De sensoren schuiven mee zodra het apparaat meer dan een kilometer verderop is. Buiten Frankrijk, Spanje, Portugal, Oostenrijk en Italië zijn ze onbekend.",
+        "description": "De sensoren schuiven mee zodra het apparaat meer dan een kilometer verderop is. Buiten Frankrijk, Spanje, Portugal en Italië zijn ze onbekend.",
         "data": {
           "volg": "Apparaat of persoon",
           "straal": "Straal"
@@ -39,7 +39,7 @@
     },
     "error": {
       "straal": "Kies een straal van 1 tot 25 kilometer.",
-      "geen_pompen": "Geen pompen in deze cirkel. Losse pompen hebben we alleen in Frankrijk, Spanje, Portugal, Oostenrijk en Italië. Kies een grotere cirkel, of ga terug en kies de prijs van een land.",
+      "geen_pompen": "Geen pompen in deze cirkel. Losse pompen hebben we alleen in Frankrijk, Spanje, Portugal en Italië. Kies een grotere cirkel, of ga terug en kies de prijs van een land.",
       "geen_verbinding": "Tankschrift.nl is niet bereikbaar. Probeer het zo nog eens."
     },
     "abort": {
