@@ -19,16 +19,16 @@ maximumprijs per dag, voor de andere landen het weekgemiddelde van de Europese C
 
 ## Installeren
 
-[![Open je Home Assistant en voeg deze repository toe aan de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=ha-tankschrift&category=integration)
+[![Open je Home Assistant en bekijk deze integratie in de Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=clardale&repository=ha-tankschrift&category=integration)
 
-1. Druk op de knop hierboven. Of ga naar *Instellingen*, *Marketplace*, *Via link toevoegen* en plak
-   `https://github.com/clardale/ha-tankschrift`. Druk op *Toevoegen*. De eerste keer vraagt Home
-   Assistant je akkoord op de risico's, en om GitHub te koppelen; daar heb je een gratis GitHub-account voor nodig. Druk na het koppelen nog een keer op de knop.
+1. Ga in Home Assistant naar *Instellingen*, *Marketplace* en zoek op **Tankschrift**. Of druk op de knop hierboven.
+   De eerste keer vraagt Home Assistant je akkoord op de risico's. Een GitHub-account heb je niet nodig.
 2. Kies *Installeren*. Vraagt Home Assistant daarna om een herstart, doe die dan eerst.
-3. *Instellingen*, *Apparaten en diensten*, *Integratie toevoegen*, *Tankschrift*.
+3. Opent het instelscherm niet vanzelf, ga dan naar *Instellingen*, *Apparaten en diensten*, *Integratie toevoegen*,
+   *Tankschrift*.
 
-De Marketplace zit in Home Assistant sinds versie 2026.11. Op een oudere versie gaat het via [HACS](https://hacs.xyz), met
-dezelfde knop. Met de hand kan ook: kopieer `custom_components/tankschrift` naar de map `custom_components` in je
+De Marketplace zit in Home Assistant sinds versie 2026.11. Op een oudere versie zoek je op
+Tankschrift in [HACS](https://hacs.xyz); HACS zelf vraagt wel om een GitHub-account. Met de hand kan ook: kopieer `custom_components/tankschrift` naar de map `custom_components` in je
 configuratiemap en start Home Assistant opnieuw.
 
 ## Sensoren
@@ -99,8 +99,9 @@ type: custom:tankschrift-card
 entity: sensor.tankschrift_nice_cheapest_diesel
 ```
 
-Use the button above, or go to *Settings*, *Marketplace*, *Add from link* and paste the address of this repository (Home
-Assistant 2026.11 or newer asks you to connect GitHub first; older versions use HACS). Then add *Tankschrift* under *Devices & services*. The interface is available in English,
+In Home
+Assistant 2026.11 or newer, go to *Settings*, *Marketplace* and search for **Tankschrift**, or use the button above. You do
+not need a GitHub account. On older versions, search for it in HACS. Then add *Tankschrift* under *Devices & services*. The interface is available in English,
 German and Dutch. Attribute names are in Dutch: `pomp` is the station, `adres` the address, `dag` the day the price
 was reported.
 
